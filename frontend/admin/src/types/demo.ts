@@ -4,7 +4,3 @@ export interface Demo {
   remark: string
   createdAt: string
 }
-
-export interface HealthInfo {
-  status: string
-}
