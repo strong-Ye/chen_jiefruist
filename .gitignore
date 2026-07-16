@@ -1,0 +1,35 @@
+# ===================== Maven / Java =====================
+backend/target/
+*.class
+# 注意：*.jar / .mvn/ / mvnw / mvnw.cmd 不忽略——Maven Wrapper 需提交，
+# 以便无系统 Maven 时也能 ./mvnw 构建运行（仅忽略构建产物 target/ 与散落 .class）
+
+# ===================== Node / Frontend =====================
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# ===================== Logs =====================
+*.log
+logs/
+
+# ===================== IDE =====================
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# ===================== Env / Secrets =====================
+.env
+.env.local
+# 注意：.env.example 是模板，需保留，不被忽略
+
+# ===================== OS =====================
+.DS_Store
+Thumbs.db
+
+# ===================== Docker 本地数据卷（不入库） =====================

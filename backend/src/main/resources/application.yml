@@ -1,0 +1,35 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: linxian-backend
+  datasource:
+    # 本地环境由 env/docker-compose.yml 的 MySQL 提供，host 端口映射到 3306
+    url: jdbc:mysql://localhost:3306/linxian?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&characterEncoding=utf8&nullCatalogMeansCurrent=true
+    username: csai
+    password: Csai@5936
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
+
+# SpringDoc OpenAPI 配置
+springdoc:
+  swagger-ui:
+    path: /doc.html
+  api-docs:
+    path: /v3/api-docs
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
